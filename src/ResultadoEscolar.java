@@ -1,5 +1,8 @@
 public class ResultadoEscolar {
     public static void main(String[] args) {
+        
+      //Condicional Encadeada
+      
         int nota = 5;
         String resultado;
 
